@@ -1,0 +1,17 @@
+# Build artifacts
+dist/
+build/
+*.zip
+
+# Reference paper (do not redistribute)
+*.pdf
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Old artifacts (keep history but ignore in working tree if needed)
+_extracted/
