@@ -1,4 +1,4 @@
-# 도메인별 K-GEO 전략 매핑
+# 도메인별 KoGEO 전략 매핑
 
 논문 §5.1 *Domain-Specific Generative Engine Optimizations* + Table 3 기반.
 한국 시장 맥락(B2C 블로그, 상세페이지, 소상공인 등)을 추가 매핑.
@@ -7,7 +7,7 @@
 
 ## 1. 논문 검증 매핑 (Table 3)
 
-| 논문 메서드 | Top-1 도메인 | Top-2 | Top-3 | K-GEO 모듈 |
+| 논문 메서드 | Top-1 도메인 | Top-2 | Top-3 | KoGEO 모듈 |
 |------------|-------------|-------|-------|-----------|
 | Authoritative | Debate | History | Science | M8 |
 | Fluency Opt. | Business | Science | Health | M4 |

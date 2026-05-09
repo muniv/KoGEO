@@ -1,4 +1,4 @@
-# K-GEO 10개 변환 모듈 상세 프롬프트
+# KoGEO 10개 변환 모듈 상세 프롬프트
 
 논문 *"GEO: Generative Engine Optimization"* (Aggarwal et al., KDD 2024, arXiv:2311.09735) 기반.
 각 모듈 적용 시 이 파일의 정의·프롬프트·체크리스트를 따른다.

@@ -1,5 +1,5 @@
 ---
-name: k-geo
+name: ko-geo
 description: >
   한국어 콘텐츠를 생성형 AI(ChatGPT, Perplexity, Gemini, Claude 등)의 응답에
   더 잘 인용되도록 GEO(Generative Engine Optimization) 최적화 변환·진단을 수행하는 스킬.
@@ -14,7 +14,7 @@ description: >
   - "AI Visibility", "AI 검색 최적화", "Answer Engine Optimization"
 ---
 
-# K-GEO
+# KoGEO — Korean Generative Engine Optimization
 
 Princeton/IIT KDD 2024 "GEO: Generative Engine Optimization" 논문 기반 한국어 콘텐츠 자동 최적화 스킬.
 
@@ -137,7 +137,7 @@ M5 (두괄식 배치)        → 구조 정리부터
 변환 완료 후 반드시 아래 형식으로 요약을 제공한다.
 
 ```
-## K-GEO 변환 완료
+## KoGEO 변환 완료
 
 **적용 모듈**: M?, M?, M? (총 N개)
 **예상 인용률 향상 (PAWC 기준)**: +XX ~ +XX%
